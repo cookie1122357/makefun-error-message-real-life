@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Error 0x2F4A: laundry completed successfully, but the clean clothes "
-    "have moved onto the bedroom chair and now refuse to leave."
+    "Error 0x2F4A: laundry finished, but the clean clothes have claimed "
+    "the bedroom chair and refuse to leave."
 )
 
 
